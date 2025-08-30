@@ -1,0 +1,339 @@
+{
+  "designSystem": {
+    "name": "Future Tech VR Design System",
+    "version": "1.0",
+    "category": "modern-tech-landing",
+    
+    "colorPalette": {
+      "shadcnTwitterTheme": {
+        "light": {
+          "background": "oklch(1.0000 0 0)",
+          "foreground": "oklch(0.1884 0.0128 248.5103)",
+          "primary": "oklch(0.6723 0.1606 244.9955)",
+          "primaryForeground": "oklch(1.0000 0 0)",
+          "secondary": "oklch(0.1884 0.0128 248.5103)",
+          "secondaryForeground": "oklch(1.0000 0 0)",
+          "accent": "oklch(0.9392 0.0166 250.8453)",
+          "accentForeground": "oklch(0.6723 0.1606 244.9955)",
+          "muted": "oklch(0.9222 0.0013 286.3737)",
+          "mutedForeground": "oklch(0.1884 0.0128 248.5103)",
+          "card": "oklch(0.9784 0.0011 197.1387)",
+          "cardForeground": "oklch(0.1884 0.0128 248.5103)",
+          "border": "oklch(0.9317 0.0118 231.6594)"
+        },
+        "dark": {
+          "background": "oklch(0 0 0)",
+          "foreground": "oklch(0.9328 0.0025 228.7857)",
+          "primary": "oklch(0.6692 0.1607 245.0110)",
+          "primaryForeground": "oklch(1.0000 0 0)",
+          "secondary": "oklch(0.9622 0.0035 219.5331)",
+          "secondaryForeground": "oklch(0.1884 0.0128 248.5103)",
+          "accent": "oklch(0.1928 0.0331 242.5459)",
+          "accentForeground": "oklch(0.6692 0.1607 245.0110)",
+          "muted": "oklch(0.2090 0 0)",
+          "mutedForeground": "oklch(0.5637 0.0078 247.9662)",
+          "card": "oklch(0.2097 0.0080 274.5332)",
+          "cardForeground": "oklch(0.8853 0 0)",
+          "border": "oklch(0.2674 0.0047 248.0045)"
+        }
+      },
+      "futureVrPalette": {
+        "surface": "#0a0e1a",
+        "surfaceElevated": "#1a1f2e",
+        "neonAccent": "#ff9500",
+        "neonSecondary": "#ffd700",
+        "electricBlue": "#0066ff",
+        "neonPink": "#ff3366"
+      },
+      "hybridPalette": {
+        "background": "oklch(0 0 0)",
+        "surface": "oklch(0.2097 0.0080 274.5332)",
+        "primary": "oklch(0.6692 0.1607 245.0110)",
+        "primaryGlow": "oklch(0.6692 0.1607 245.0110 / 0.3)",
+        "accent": "#ff9500",
+        "accentGlow": "rgba(255, 149, 0, 0.3)",
+        "text": "oklch(0.9328 0.0025 228.7857)",
+        "textMuted": "oklch(0.5637 0.0078 247.9662)",
+        "border": "oklch(0.2674 0.0047 248.0045)",
+        "borderGlow": "oklch(0.6692 0.1607 245.0110 / 0.2)"
+      },
+      "gradients": {
+        "heroGlow": "radial-gradient(circle, oklch(0.6692 0.1607 245.0110) 0%, #ff3366 50%, #ff9500 100%)",
+        "twitterPrimary": "linear-gradient(135deg, oklch(0.6723 0.1606 244.9955), oklch(0.6692 0.1607 245.0110))",
+        "neonHighlight": "linear-gradient(45deg, #ff9500, oklch(0.6692 0.1607 245.0110))",
+        "cardBackground": "oklch(0.2097 0.0080 274.5332 / 0.6)"
+      }
+    },
+
+    "typography": {
+      "fontFamilies": {
+        "primary": "system-ui, -apple-system, sans-serif",
+        "display": "bold, condensed sans-serif"
+      },
+      "scale": {
+        "hero": {
+          "fontSize": "clamp(3rem, 8vw, 6rem)",
+          "fontWeight": "900",
+          "lineHeight": "0.9",
+          "letterSpacing": "-0.02em"
+        },
+        "subHero": {
+          "fontSize": "clamp(2rem, 6vw, 4rem)",
+          "fontWeight": "800",
+          "lineHeight": "0.95"
+        },
+        "body": {
+          "fontSize": "1rem",
+          "fontWeight": "400",
+          "lineHeight": "1.6"
+        },
+        "caption": {
+          "fontSize": "0.875rem",
+          "fontWeight": "500",
+          "lineHeight": "1.4"
+        }
+      },
+      "treatments": {
+        "heroText": {
+          "textTransform": "uppercase",
+          "mixBlendMode": "screen"
+        },
+        "twitterBlueAccent": {
+          "background": "linear-gradient(135deg, oklch(0.6723 0.1606 244.9955), oklch(0.6692 0.1607 245.0110))",
+          "WebkitBackgroundClip": "text",
+          "WebkitTextFillColor": "transparent"
+        },
+        "neonOrangeAccent": {
+          "background": "linear-gradient(45deg, #ff9500, oklch(0.6692 0.1607 245.0110))",
+          "WebkitBackgroundClip": "text",
+          "WebkitTextFillColor": "transparent"
+        },
+        "glowText": {
+          "textShadow": "0 0 20px oklch(0.6692 0.1607 245.0110 / 0.5)"
+        }
+      }
+    },
+
+    "layout": {
+      "structure": "asymmetric-hero",
+      "grid": {
+        "columns": "1fr 1fr",
+        "gap": "2rem",
+        "breakpoint": "768px"
+      },
+      "spacing": {
+        "section": "6rem",
+        "container": "clamp(1rem, 5vw, 4rem)",
+        "element": "2rem"
+      },
+      "contentFlow": {
+        "primary": "left-aligned",
+        "secondary": "right-positioned"
+      }
+    },
+
+    "components": {
+      "navigation": {
+        "type": "horizontal-minimal",
+        "position": "fixed-top",
+        "background": "rgba(10, 14, 26, 0.9)",
+        "backdropFilter": "blur(20px)",
+        "items": "text-links",
+        "cta": "pill-button"
+      },
+      
+      "hero": {
+        "layout": "split-content",
+        "textPosition": "left",
+        "mediaPosition": "center-right",
+        "overlay": "gradient-glow",
+        "animation": "floating-elements"
+      },
+
+      "statsCards": {
+        "style": "twitter-glassmorphism",
+        "background": "oklch(0.2097 0.0080 274.5332 / 0.6)",
+        "backdropFilter": "blur(20px)",
+        "border": "1px solid oklch(0.2674 0.0047 248.0045)",
+        "borderRadius": "1.3rem",
+        "layout": "vertical-stack",
+        "spacing": "1rem",
+        "animation": "fade-in-up",
+        "glow": "0 0 30px oklch(0.6692 0.1607 245.0110 / 0.1)"
+      },
+
+      "buttons": {
+        "primary": {
+          "background": "oklch(0.6692 0.1607 245.0110)",
+          "color": "oklch(1.0000 0 0)",
+          "borderRadius": "1.3rem",
+          "padding": "0.75rem 2rem",
+          "fontWeight": "600",
+          "border": "none",
+          "boxShadow": "0 0 20px oklch(0.6692 0.1607 245.0110 / 0.3)"
+        },
+        "secondary": {
+          "background": "transparent",
+          "color": "oklch(0.9328 0.0025 228.7857)",
+          "border": "2px solid oklch(0.6692 0.1607 245.0110)",
+          "borderRadius": "1.3rem",
+          "padding": "0.75rem 2rem",
+          "fontWeight": "600"
+        },
+        "accent": {
+          "background": "linear-gradient(135deg, #ff9500, oklch(0.6692 0.1607 245.0110))",
+          "color": "oklch(1.0000 0 0)",
+          "borderRadius": "1.3rem",
+          "padding": "0.75rem 2rem",
+          "fontWeight": "600",
+          "border": "none",
+          "boxShadow": "0 0 25px rgba(255, 149, 0, 0.4)"
+        }
+      }
+    },
+
+    "visualEffects": {
+      "glowEffects": {
+        "twitterBlueGlow": {
+          "type": "box-shadow",
+          "value": "0 0 30px oklch(0.6692 0.1607 245.0110 / 0.3)"
+        },
+        "neonOrangeGlow": {
+          "type": "box-shadow", 
+          "value": "0 0 30px rgba(255, 149, 0, 0.4)"
+        },
+        "heroGlow": {
+          "type": "radial-gradient-overlay",
+          "colors": ["oklch(0.6692 0.1607 245.0110)", "#ff3366", "#ff9500"],
+          "opacity": 0.3,
+          "blur": "60px"
+        },
+        "borderGlow": {
+          "type": "border-glow",
+          "value": "0 0 20px oklch(0.6692 0.1607 245.0110 / 0.2)"
+        }
+      },
+      "twitterGlassmorphism": {
+        "background": "oklch(0.2097 0.0080 274.5332 / 0.6)",
+        "backdropFilter": "blur(20px)",
+        "border": "1px solid oklch(0.2674 0.0047 248.0045)",
+        "boxShadow": "0 8px 32px oklch(0 0 0 / 0.3)"
+      },
+      "hybridGlassmorphism": {
+        "background": "linear-gradient(135deg, oklch(0.2097 0.0080 274.5332 / 0.6), oklch(0.1928 0.0331 242.5459 / 0.4))",
+        "backdropFilter": "blur(20px)",
+        "border": "1px solid oklch(0.6692 0.1607 245.0110 / 0.2)",
+        "boxShadow": "0 8px 32px oklch(0 0 0 / 0.4), 0 0 20px oklch(0.6692 0.1607 245.0110 / 0.1)"
+      },
+      "animations": {
+        "floatingElements": "subtle vertical movement",
+        "fadeInUp": "opacity and transform transition",
+        "glowPulse": "periodic glow intensity change"
+      }
+    },
+
+    "imagery": {
+      "style": "high-tech-3d",
+      "treatment": "neon-lit",
+      "composition": "central-focus",
+      "effects": ["glow", "reflection", "depth"]
+    },
+
+    "shadcnIntegration": {
+      "fonts": {
+        "sans": "Open Sans, sans-serif",
+        "serif": "Georgia, serif", 
+        "mono": "Menlo, monospace"
+      },
+      "radius": "1.3rem",
+      "shadows": {
+        "twitterBlue": "0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.15)",
+        "custom": "0 4px 6px -1px oklch(0.6692 0.1607 245.0110 / 0.1), 0 2px 4px -1px oklch(0 0 0 / 0.06)"
+      },
+      "cssVariables": {
+        "primary": "oklch(0.6692 0.1607 245.0110)",
+        "primaryForeground": "oklch(1.0000 0 0)",
+        "background": "oklch(0 0 0)",
+        "foreground": "oklch(0.9328 0.0025 228.7857)",
+        "muted": "oklch(0.2090 0 0)",
+        "mutedForeground": "oklch(0.5637 0.0078 247.9662)",
+        "accent": "oklch(0.1928 0.0331 242.5459)",
+        "accentForeground": "oklch(0.6692 0.1607 245.0110)",
+        "card": "oklch(0.2097 0.0080 274.5332)",
+        "cardForeground": "oklch(0.8853 0 0)",
+        "border": "oklch(0.2674 0.0047 248.0045)"
+      }
+    },
+
+    "designPrinciples": {
+      "colorHarmony": "twitter-blue-with-neon-accents",
+      "contrast": "oklch-based-high-contrast",
+      "hierarchy": "size-color-and-glow-based",
+      "spacing": "generous-whitespace-1.3rem-radius",
+      "focus": "twitter-blue-primary-with-orange-highlights",
+      "mood": "professional-futuristic-premium",
+      "interactivity": "glow-enhanced-hover-states",
+      "accessibility": "oklch-color-space-optimized"
+    },
+
+    "responsiveBehavior": {
+      "breakpoints": {
+        "mobile": "320px",
+        "tablet": "768px",
+        "desktop": "1024px",
+        "large": "1440px"
+      },
+      "adaptations": {
+        "mobile": {
+          "layout": "single-column",
+          "hero": "stacked-content",
+          "navigation": "hamburger-menu"
+        },
+        "tablet": {
+          "layout": "flexible-grid",
+          "hero": "balanced-split"
+        },
+        "desktop": {
+          "layout": "asymmetric-grid",
+          "hero": "dominant-visual"
+        }
+      }
+    },
+
+    "contentStrategy": {
+      "headline": {
+        "structure": "action-oriented-phrase",
+        "emphasis": "highlight-key-words",
+        "style": "bold-declarative"
+      },
+      "supporting": {
+        "type": "benefit-focused",
+        "length": "concise-descriptive",
+        "tone": "aspirational"
+      },
+      "social_proof": {
+        "format": "numerical-stats",
+        "presentation": "card-based",
+        "emphasis": "large-numbers"
+      }
+    },
+
+    "technicalSpecs": {
+      "performanceTargets": {
+        "loadTime": "< 2s",
+        "interactionDelay": "< 100ms",
+        "animationFramerate": "60fps"
+      },
+      "accessibility": {
+        "contrast": "WCAG AA compliant",
+        "focusIndicators": "visible",
+        "alternativeText": "descriptive"
+      },
+      "implementation": {
+        "framework": "component-based",
+        "styling": "utility-first-css",
+        "animations": "css-transforms-preferred"
+      }
+    }
+  }
+}

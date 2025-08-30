@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+:root {
+  /* Design System Colors - Light Theme */
+  --background: oklch(1.0000 0 0);
+  --foreground: oklch(0.1884 0.0128 248.5103);
+  --primary: oklch(0.6723 0.1606 244.9955);
+  --primary-foreground: oklch(1.0000 0 0);
+  --secondary: oklch(0.1884 0.0128 248.5103);
+  --secondary-foreground: oklch(1.0000 0 0);
+  --accent: oklch(0.9392 0.0166 250.8453);
+  --accent-foreground: oklch(0.6723 0.1606 244.9955);
+  --muted: oklch(0.9222 0.0013 286.3737);
+  --muted-foreground: oklch(0.1884 0.0128 248.5103);
+  --card: oklch(0.9784 0.0011 197.1387);
+  --card-foreground: oklch(0.1884 0.0128 248.5103);
+  --border: oklch(0.9317 0.0118 231.6594);
+  
+  /* Future VR Palette */
+  --surface: #0a0e1a;
+  --surface-elevated: #1a1f2e;
+  --neon-accent: #ff9500;
+  --neon-secondary: #ffd700;
+  --electric-blue: #0066ff;
+  --neon-pink: #ff3366;
+  
+  /* Hybrid Palette */
+  --primary-glow: oklch(0.6692 0.1607 245.0110 / 0.3);
+  --accent-glow: rgba(255, 149, 0, 0.3);
+  --border-glow: oklch(0.6692 0.1607 245.0110 / 0.2);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Design System Colors - Dark Theme */
+    --background: oklch(0 0 0);
+    --foreground: oklch(0.9328 0.0025 228.7857);
+    --primary: oklch(0.6692 0.1607 245.0110);
+    --primary-foreground: oklch(1.0000 0 0);
+    --secondary: oklch(0.9622 0.0035 219.5331);
+    --secondary-foreground: oklch(0.1884 0.0128 248.5103);
+    --accent: oklch(0.1928 0.0331 242.5459);
+    --accent-foreground: oklch(0.6692 0.1607 245.0110);
+    --muted: oklch(0.2090 0 0);
+    --muted-foreground: oklch(0.5637 0.0078 247.9662);
+    --card: oklch(0.2097 0.0080 274.5332);
+    --card-foreground: oklch(0.8853 0 0);
+    --border: oklch(0.2674 0.0047 248.0045);
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-surface: var(--surface);
+  --color-neon-accent: var(--neon-accent);
+  --color-neon-secondary: var(--neon-secondary);
+  --color-electric-blue: var(--electric-blue);
+  --color-neon-pink: var(--neon-pink);
+  --font-sans: system-ui, -apple-system, sans-serif;
+  --font-display: bold, condensed sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+}
+
+/* Custom utility classes for the design system */
+.glassmorphism {
+  background: oklch(0.2097 0.0080 274.5332 / 0.6);
+  backdrop-filter: blur(20px);
+  border: 1px solid oklch(0.2674 0.0047 248.0045);
+  border-radius: 1.3rem;
+}
+
+.hero-glow {
+  background: radial-gradient(circle, oklch(0.6692 0.1607 245.0110) 0%, #ff3366 50%, #ff9500 100%);
+  opacity: 0.3;
+  filter: blur(60px);
+}
+
+.neon-glow {
+  box-shadow: 0 0 30px oklch(0.6692 0.1607 245.0110 / 0.3);
+}
+
+.neon-orange-glow {
+  box-shadow: 0 0 25px rgba(255, 149, 0, 0.4);
+}
+
+.text-gradient-primary {
+  background: linear-gradient(135deg, oklch(0.6723 0.1606 244.9955), oklch(0.6692 0.1607 245.0110));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-neon {
+  background: linear-gradient(45deg, #ff9500, oklch(0.6692 0.1607 245.0110));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
